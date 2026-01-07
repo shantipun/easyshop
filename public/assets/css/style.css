@@ -1,0 +1,36 @@
+.theme-navbar{
+    background: linear-gradient(135deg, #0f2027, #041670ff);
+}
+.navbar-brand{
+    color:white;
+}
+.theme-navbar-light{
+    background-color: #aacef3;
+}
+.theme-orange-btn{
+    background-color: #FF6600;
+}
+.theme-orange-btn:hover{
+    background-color: #FF6600;
+    opacity: 0.9;
+}
+.theme-green-btn{
+    background-color: #28A745;
+}
+.theme-green-btn:hover{
+    background-color: #28A745;
+    opacity: 0.9;
+}
+.theme-footer{
+    background-color: #0066CC;
+    
+}
+.theme-product img:hover{
+    transform: scaleX(-1);
+}
+body {
+    font-family: 'Lato', sans-serif;
+}
+.checked{
+    color:orange;
+}
